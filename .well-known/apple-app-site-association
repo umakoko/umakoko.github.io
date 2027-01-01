@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["W7S42GBX69.app.marksend.ipad"],
+        "components": [
+          { "/": "/marksend-connect/", "comment": "PC の QR コードのリンク。MarkSend アプリで開く" },
+          { "/": "/marksend-connect", "comment": "うしろの / がない形" }
+        ]
+      }
+    ]
+  }
+}
